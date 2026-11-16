@@ -1,0 +1,62 @@
+{
+ "1": {
+  "kegunaan": "Meredakan demam dan nyeri ringan sampai sedang, seperti sakit kepala, sakit gigi, dan nyeri otot.",
+  "dosis": "Dewasa: 1-2 tablet (500-1000 mg) setiap 4-6 jam bila perlu. Maksimal 4 gram (8 tablet) dalam 24 jam. Boleh diminum sebelum atau sesudah makan.",
+  "peringatan": "Jangan melebihi dosis maksimal. Hati-hati bila ada gangguan hati atau sering minum alkohol. Jangan digabung dengan obat lain yang juga mengandung paracetamol. Bila demam lebih dari 3 hari, periksa ke dokter."
+ },
+ "2": {
+  "kegunaan": "Antibiotik untuk mengobati infeksi akibat bakteri, misalnya infeksi saluran napas, telinga, kulit, dan saluran kemih. Tidak berguna untuk flu atau infeksi virus.",
+  "dosis": "Dosis dan lama pemakaian mengikuti resep dokter. Umumnya dewasa 250-500 mg setiap 8 jam. Habiskan sesuai resep walaupun gejala sudah membaik.",
+  "peringatan": "Hanya boleh dibeli dengan resep dokter. Jangan dipakai bila alergi penisilin. Hentikan dan segera ke dokter bila muncul ruam, bengkak, atau sesak napas."
+ },
+ "3": {
+  "kegunaan": "Membantu menjaga daya tahan tubuh dan memenuhi kebutuhan vitamin C harian.",
+  "dosis": "Dewasa: 1 tablet sekali sehari sesudah makan.",
+  "peringatan": "Dosis berlebih dapat menyebabkan mual, diare, atau gangguan lambung. Hati-hati bila punya riwayat batu ginjal. Tanyakan ke dokter atau apoteker bila sedang hamil atau menyusui."
+ },
+ "4": {
+  "kegunaan": "Alat untuk mengukur suhu tubuh. Suhu 38 derajat Celsius ke atas pada dewasa umumnya dianggap demam.",
+  "dosis": "Bukan obat, jadi tidak ada dosis. Cara pakai: bersihkan ujung sensor, nyalakan, letakkan di ketiak dengan lengan dirapatkan, tunggu bunyi bip, lalu baca angkanya.",
+  "peringatan": "Bersihkan dengan alkohol setelah dipakai. Ganti baterai bila layar redup. Jangan dipakai bila alat rusak atau hasilnya tidak wajar."
+ },
+ "5": {
+  "kegunaan": "Meredakan gejala maag akibat asam lambung berlebih, seperti nyeri ulu hati, perut kembung, dan mual.",
+  "dosis": "Dewasa: 1-2 tablet dikunyah sampai halus, 3-4 kali sehari, sekitar 1 jam sebelum makan dan sebelum tidur.",
+  "peringatan": "Beri jarak sekitar 2 jam dengan obat lain. Jangan dipakai terus-menerus lebih dari 2 minggu tanpa saran dokter. Hati-hati bila ada penyakit ginjal."
+ },
+ "6": {
+  "kegunaan": "Menurunkan produksi asam lambung. Dipakai untuk tukak lambung, GERD, dan nyeri ulu hati yang sering kambuh.",
+  "dosis": "Umumnya 1 kapsul (20 mg) sekali sehari sebelum makan pagi. Dosis dan lama pemakaian sesuai resep dokter.",
+  "peringatan": "Hanya boleh dibeli dengan resep dokter. Telan kapsul utuh, jangan dikunyah. Pemakaian jangka panjang perlu pengawasan dokter."
+ },
+ "7": {
+  "kegunaan": "Membantu memenuhi kebutuhan vitamin dan mineral harian anak, terutama saat nafsu makan menurun.",
+  "dosis": "Ikuti takaran pada kemasan sesuai usia anak, umumnya sekali sehari sesudah makan. Tanyakan ke apoteker untuk takaran yang tepat bagi anak Anda.",
+  "peringatan": "Simpan jauh dari jangkauan anak. Jangan melebihi takaran. Bukan pengganti makanan bergizi."
+ },
+ "8": {
+  "kegunaan": "Alat untuk mengukur tekanan darah dan denyut nadi di rumah.",
+  "dosis": "Bukan obat, jadi tidak ada dosis. Cara pakai: duduk tenang 5 menit, letakkan lengan setinggi jantung, pasang manset di lengan atas, tekan tombol mulai, jangan bergerak atau berbicara selama pengukuran.",
+  "peringatan": "Ukur pada jam yang sama setiap hari. Hasil tinggi yang berulang perlu diperiksakan ke dokter. Alat ini bukan pengganti diagnosis dokter."
+ },
+ "9": {
+  "kegunaan": "Menghangatkan badan, meredakan perut kembung, gigitan serangga, dan hidung tersumbat ringan lewat aromanya.",
+  "dosis": "Oleskan tipis pada bagian yang diperlukan seperti perut, punggung, atau leher, 2-3 kali sehari. Aromanya juga bisa dihirup.",
+  "peringatan": "Hanya untuk pemakaian luar. Jauhkan dari mata dan luka terbuka. Jangan diminum. Tanyakan ke dokter sebelum dipakai pada bayi atau kulit yang sangat sensitif."
+ },
+ "10": {
+  "kegunaan": "Mendukung daya tahan tubuh dan membantu pemulihan saat diare.",
+  "dosis": "Dewasa: 1 tablet (20 mg) sekali sehari sesudah makan. Untuk diare anak, ikuti anjuran dokter atau apoteker.",
+  "peringatan": "Minum sesudah makan agar tidak mual. Jangan melebihi dosis. Beri jarak dengan suplemen zat besi atau kalsium."
+ },
+ "11": {
+  "kegunaan": "Nutrisi pendamping untuk bayi usia 6-12 bulan, diberikan bersama makanan pendamping ASI.",
+  "dosis": "Ikuti takaran dan jadwal pada kemasan sesuai usia bayi. Gunakan air matang dan botol bersih, lalu habiskan dalam 1 jam setelah dibuat.",
+  "peringatan": "ASI tetap makanan terbaik bagi bayi. Jangan menambah takaran. Simpan di tempat sejuk, kering, dan tertutup rapat. Konsultasi ke dokter bila bayi alergi susu sapi."
+ },
+ "12": {
+  "kegunaan": "Membersihkan tangan saat sabun dan air tidak tersedia.",
+  "dosis": "Tuang secukupnya, gosok ke seluruh permukaan tangan sekitar 20 detik sampai kering.",
+  "peringatan": "Hanya untuk pemakaian luar. Jauhkan dari api dan mata. Jangan diminum. Tidak menggantikan cuci tangan bila tangan terlihat kotor."
+ }
+}
